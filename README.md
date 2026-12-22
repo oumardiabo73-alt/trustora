@@ -2,6 +2,8 @@
 
 MVP React/TypeScript + Tailwind CSS pour une infrastructure de confiance dans le commerce numérique au Burkina Faso.
 
+Plateforme SaaS TRUSTORA pour la confiance dans le commerce numérique.
+
 ## Lancement local
 
 ```bash
